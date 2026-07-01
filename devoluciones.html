@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devoluciones | KYRO</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { white: '#ffffff', offwhite: '#f5f5f5', dark: '#111111', muted: '#6b6b6b' }
+          },
+          fontFamily: { sans: ['Inter','sans-serif'], display: ['Outfit','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-brand-dark antialiased">
+
+  <header class="fixed top-0 left-0 right-0 z-40 glass-panel">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display font-bold tracking-widest text-2xl text-brand-dark">KYRO</a>
+      <button onclick="history.back()" class="flex items-center gap-2 text-sm font-medium text-brand-muted hover:text-brand-dark transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/>
+        </svg>
+        Volver
+      </button>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 pt-36 pb-24">
+    <span class="text-xs uppercase tracking-widest text-neutral-400 font-bold block mb-2">Soporte</span>
+    <h1 class="text-4xl font-extrabold tracking-tight text-brand-dark mb-4">Devoluciones</h1>
+    <p class="text-brand-muted text-lg mb-12">30 días para cambiar de opinión, sin preguntas.</p>
+
+    <div class="space-y-10">
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+        <div class="bg-neutral-50 border border-neutral-100 rounded-2xl p-6 space-y-2">
+          <p class="font-display text-3xl font-extrabold text-brand-dark">30</p>
+          <p class="text-sm text-brand-muted">días para devolver</p>
+        </div>
+        <div class="bg-neutral-50 border border-neutral-100 rounded-2xl p-6 space-y-2">
+          <p class="font-display text-3xl font-extrabold text-brand-dark">0€</p>
+          <p class="text-sm text-brand-muted">coste de devolución</p>
+        </div>
+        <div class="bg-neutral-50 border border-neutral-100 rounded-2xl p-6 space-y-2">
+          <p class="font-display text-3xl font-extrabold text-brand-dark">5</p>
+          <p class="text-sm text-brand-muted">días para el reembolso</p>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <h2 class="text-xl font-bold text-brand-dark">Proceso de devolución</h2>
+        <ol class="space-y-4">
+          <li class="flex gap-4">
+            <span class="w-8 h-8 bg-brand-dark text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">1</span>
+            <div>
+              <p class="font-medium text-brand-dark text-sm">Contáctanos</p>
+              <p class="text-brand-muted text-sm mt-1">Escríbenos a soporte@kyro.es indicando tu número de pedido y el motivo de la devolución.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 bg-brand-dark text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">2</span>
+            <div>
+              <p class="font-medium text-brand-dark text-sm">Recibe la etiqueta</p>
+              <p class="text-brand-muted text-sm mt-1">Te enviamos una etiqueta de devolución prepagada por correo. Sin costes adicionales.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 bg-brand-dark text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">3</span>
+            <div>
+              <p class="font-medium text-brand-dark text-sm">Empaqueta y envía</p>
+              <p class="text-brand-muted text-sm mt-1">Devuelve el producto en su embalaje original desde cualquier punto de recogida.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-8 h-8 bg-brand-dark text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">4</span>
+            <div>
+              <p class="font-medium text-brand-dark text-sm">Reembolso</p>
+              <p class="text-brand-muted text-sm mt-1">En un máximo de 5 días hábiles tras recibir el producto, procesamos el reembolso al método de pago original.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="bg-neutral-50 border border-neutral-100 rounded-2xl p-6 space-y-2">
+        <h2 class="text-sm font-bold text-brand-dark uppercase tracking-wider">Condiciones</h2>
+        <ul class="space-y-2 text-sm text-brand-muted">
+          <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 bg-neutral-400 rounded-full flex-shrink-0"></span>El producto debe estar en su estado original, sin uso.</li>
+          <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 bg-neutral-400 rounded-full flex-shrink-0"></span>Debe incluir el embalaje y todos los accesorios originales.</li>
+          <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 bg-neutral-400 rounded-full flex-shrink-0"></span>El plazo de 30 días se cuenta desde la fecha de recepción.</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-neutral-100 py-8 text-center text-xs text-neutral-400">
+    © 2026 KYRO. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>

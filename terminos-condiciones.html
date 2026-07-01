@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos y Condiciones | KYRO</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { white: '#ffffff', offwhite: '#f5f5f5', dark: '#111111', muted: '#6b6b6b' }
+          },
+          fontFamily: { sans: ['Inter','sans-serif'], display: ['Outfit','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-brand-dark antialiased">
+
+  <header class="fixed top-0 left-0 right-0 z-40 glass-panel">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display font-bold tracking-widest text-2xl text-brand-dark">KYRO</a>
+      <button onclick="history.back()" class="flex items-center gap-2 text-sm font-medium text-brand-muted hover:text-brand-dark transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/>
+        </svg>
+        Volver
+      </button>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 pt-36 pb-24">
+    <span class="text-xs uppercase tracking-widest text-neutral-400 font-bold block mb-2">Información</span>
+    <h1 class="text-4xl font-extrabold tracking-tight text-brand-dark mb-4">Términos y Condiciones</h1>
+    <p class="text-xs text-neutral-400 mb-12">Última actualización: 1 de julio de 2026</p>
+
+    <div class="space-y-10 text-sm text-brand-muted leading-relaxed">
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">1. Identificación del vendedor</h2>
+        <p>KYRO es una marca comercial operada por KYRO S.L., con domicilio en España. Para cualquier consulta puedes contactarnos en <strong class="text-brand-dark">soporte@kyro.es</strong>.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">2. Objeto</h2>
+        <p>Las presentes condiciones regulan la relación contractual entre KYRO y el usuario que realiza una compra a través de este sitio web, con plena aceptación de ambas partes.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">3. Proceso de compra</h2>
+        <p>El usuario selecciona los productos, los añade al carrito y completa el formulario de envío. La confirmación del pedido se envía al correo electrónico proporcionado. KYRO se reserva el derecho de cancelar pedidos en caso de error en el precio o falta de stock.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">4. Precios e IVA</h2>
+        <p>Todos los precios mostrados en la tienda incluyen el IVA vigente. KYRO se reserva el derecho de modificar los precios en cualquier momento, sin que ello afecte a los pedidos ya confirmados.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">5. Envío y entrega</h2>
+        <p>Los envíos se realizan en un plazo de 24 a 48 horas laborables para la Península. El envío es gratuito en todos los pedidos. Consulta la página de <a href="envios-entregas.html" class="text-brand-dark underline underline-offset-4">Envíos y Entregas</a> para más información.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">6. Devoluciones y desistimiento</h2>
+        <p>El usuario dispone de 30 días naturales desde la recepción del producto para ejercer su derecho de desistimiento, sin necesidad de justificación. El reembolso se efectuará en un máximo de 5 días hábiles. Consulta la página de <a href="devoluciones.html" class="text-brand-dark underline underline-offset-4">Devoluciones</a> para más detalle.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">7. Garantía</h2>
+        <p>Todos los productos KYRO incluyen una garantía oficial de 2 años frente a defectos de fabricación, conforme a la legislación española y europea vigente. Consulta la página de <a href="garantia.html" class="text-brand-dark underline underline-offset-4">Garantía</a> para más información.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">8. Propiedad intelectual</h2>
+        <p>Todos los contenidos de este sitio web (textos, imágenes, logotipos, diseños) son propiedad de KYRO S.L. y están protegidos por la legislación de propiedad intelectual. Queda prohibida su reproducción sin autorización expresa.</p>
+      </div>
+
+      <div class="space-y-3">
+        <h2 class="text-base font-bold text-brand-dark">9. Legislación aplicable</h2>
+        <p>Las presentes condiciones se rigen por la legislación española. Para la resolución de cualquier controversia, las partes se someten a los juzgados y tribunales del domicilio del consumidor.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-neutral-100 py-8 text-center text-xs text-neutral-400">
+    © 2026 KYRO. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>

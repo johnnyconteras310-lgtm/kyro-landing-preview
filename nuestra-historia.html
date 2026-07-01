@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestra Historia | KYRO</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { white: '#ffffff', offwhite: '#f5f5f5', dark: '#111111', muted: '#6b6b6b' }
+          },
+          fontFamily: { sans: ['Inter','sans-serif'], display: ['Outfit','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-brand-dark antialiased">
+
+  <header class="fixed top-0 left-0 right-0 z-40 glass-panel">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display font-bold tracking-widest text-2xl text-brand-dark">KYRO</a>
+      <button onclick="history.back()" class="flex items-center gap-2 text-sm font-medium text-brand-muted hover:text-brand-dark transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/>
+        </svg>
+        Volver
+      </button>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 pt-36 pb-24">
+    <span class="text-xs uppercase tracking-widest text-neutral-400 font-bold block mb-2">Información</span>
+    <h1 class="text-4xl font-extrabold tracking-tight text-brand-dark mb-4">Nuestra Historia</h1>
+    <p class="text-brand-muted text-lg mb-16 leading-relaxed">
+      KYRO nació de una frustración sencilla: demasiado ruido en el escritorio.
+    </p>
+
+    <div class="space-y-16">
+
+      <div class="space-y-4">
+        <h2 class="text-xl font-bold text-brand-dark">El origen</h2>
+        <p class="text-brand-muted text-sm leading-relaxed">
+          En 2024, un equipo de diseñadores y desarrolladores hartos del caos visual y sonoro de sus escritorios decidió crear algo diferente. No querían más cables, más LEDs, más botones innecesarios. Querían herramientas que simplemente desaparecieran mientras trabajaban.
+        </p>
+        <p class="text-brand-muted text-sm leading-relaxed">
+          Así nació KYRO. Un nombre que evoca claridad, velocidad y precisión. Una marca construida sobre una sola idea: <strong class="text-brand-dark">menos es más</strong>.
+        </p>
+      </div>
+
+      <div class="border-l-2 border-neutral-200 pl-8 space-y-10">
+        <div class="relative">
+          <span class="absolute -left-[2.65rem] top-1 w-4 h-4 bg-brand-dark rounded-full border-2 border-white"></span>
+          <p class="text-xs uppercase tracking-widest text-neutral-400 font-bold mb-1">2024</p>
+          <h3 class="font-display font-bold text-brand-dark">La idea</h3>
+          <p class="text-sm text-brand-muted mt-1 leading-relaxed">Primer prototipo del Ratón Essential. Meses de iteración para lograr el equilibrio perfecto entre peso, silencio y autonomía.</p>
+        </div>
+        <div class="relative">
+          <span class="absolute -left-[2.65rem] top-1 w-4 h-4 bg-brand-dark rounded-full border-2 border-white"></span>
+          <p class="text-xs uppercase tracking-widest text-neutral-400 font-bold mb-1">2025</p>
+          <h3 class="font-display font-bold text-brand-dark">El equipo crece</h3>
+          <p class="text-sm text-brand-muted mt-1 leading-relaxed">Incorporamos ingenieros de hardware especializados en conectividad inalámbrica de baja latencia. Desarrollo del Ratón Premium con Bluetooth 5.2.</p>
+        </div>
+        <div class="relative">
+          <span class="absolute -left-[2.65rem] top-1 w-4 h-4 bg-white border-2 border-brand-dark rounded-full"></span>
+          <p class="text-xs uppercase tracking-widest text-neutral-400 font-bold mb-1">2026</p>
+          <h3 class="font-display font-bold text-brand-dark">DROP 01 — Ahora</h3>
+          <p class="text-sm text-brand-muted mt-1 leading-relaxed">Lanzamiento oficial de la primera colección KYRO. Edición limitada. Diseñada para durar.</p>
+        </div>
+      </div>
+
+      <div class="bg-brand-dark text-white rounded-2xl p-8 space-y-4">
+        <p class="text-xs uppercase tracking-widest text-neutral-400 font-bold">Filosofía KYRO</p>
+        <p class="font-display text-2xl font-extrabold leading-tight">
+          "Las mejores herramientas son las que no notas que están ahí."
+        </p>
+        <p class="text-neutral-400 text-sm leading-relaxed">
+          Cada decisión de diseño en KYRO parte de esa premisa. Si algo llama la atención, sobra.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-neutral-100 py-8 text-center text-xs text-neutral-400">
+    © 2026 KYRO. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>

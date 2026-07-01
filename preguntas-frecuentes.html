@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preguntas Frecuentes | KYRO</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { white: '#ffffff', offwhite: '#f5f5f5', dark: '#111111', muted: '#6b6b6b' }
+          },
+          fontFamily: { sans: ['Inter','sans-serif'], display: ['Outfit','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-brand-dark antialiased">
+
+  <header class="fixed top-0 left-0 right-0 z-40 glass-panel">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display font-bold tracking-widest text-2xl text-brand-dark">KYRO</a>
+      <button onclick="history.back()" class="flex items-center gap-2 text-sm font-medium text-brand-muted hover:text-brand-dark transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/>
+        </svg>
+        Volver
+      </button>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 pt-36 pb-24">
+    <span class="text-xs uppercase tracking-widest text-neutral-400 font-bold block mb-2">Soporte</span>
+    <h1 class="text-4xl font-extrabold tracking-tight text-brand-dark mb-12">Preguntas Frecuentes</h1>
+
+    <div class="space-y-6">
+
+      <details class="group border border-neutral-100 rounded-xl p-6 cursor-pointer">
+        <summary class="font-display font-semibold text-lg text-brand-dark flex items-center justify-between list-none">
+          ¿Cuánto dura la batería del ratón?
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </summary>
+        <p class="mt-4 text-brand-muted text-sm leading-relaxed">
+          El <strong>Ratón Essential</strong> tiene una autonomía de hasta <strong>2 meses</strong> con una sola carga. El <strong>Ratón Premium</strong> ofrece hasta <strong>6 semanas</strong> gracias a su conexión Bluetooth 5.2 optimizada.
+        </p>
+      </details>
+
+      <details class="group border border-neutral-100 rounded-xl p-6 cursor-pointer">
+        <summary class="font-display font-semibold text-lg text-brand-dark flex items-center justify-between list-none">
+          ¿Con qué sistemas operativos son compatibles?
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </summary>
+        <p class="mt-4 text-brand-muted text-sm leading-relaxed">
+          Todos los productos KYRO son compatibles con <strong>Windows, macOS y Linux</strong>. No requieren instalación de drivers adicionales, funcionan de forma inmediata al conectarlos.
+        </p>
+      </details>
+
+      <details class="group border border-neutral-100 rounded-xl p-6 cursor-pointer">
+        <summary class="font-display font-semibold text-lg text-brand-dark flex items-center justify-between list-none">
+          ¿Puedo devolver el producto si no me convence?
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </summary>
+        <p class="mt-4 text-brand-muted text-sm leading-relaxed">
+          Sí. Dispones de <strong>30 días</strong> desde la recepción para devolver el producto sin ningún coste adicional. El artículo debe estar en su estado original con el embalaje incluido.
+        </p>
+      </details>
+
+      <details class="group border border-neutral-100 rounded-xl p-6 cursor-pointer">
+        <summary class="font-display font-semibold text-lg text-brand-dark flex items-center justify-between list-none">
+          ¿Cómo funciona la conexión inalámbrica?
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </summary>
+        <p class="mt-4 text-brand-muted text-sm leading-relaxed">
+          El <strong>Ratón Essential</strong> utiliza un receptor USB nano de 2.4GHz para conexión instantánea. El <strong>Ratón Premium</strong> conecta vía <strong>Bluetooth 5.2</strong> directamente sin receptor, con alcance de hasta 10 metros.
+        </p>
+      </details>
+
+      <details class="group border border-neutral-100 rounded-xl p-6 cursor-pointer">
+        <summary class="font-display font-semibold text-lg text-brand-dark flex items-center justify-between list-none">
+          ¿Los clics son realmente silenciosos?
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-neutral-400 group-open:rotate-180 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </summary>
+        <p class="mt-4 text-brand-muted text-sm leading-relaxed">
+          Sí. Todos los ratones KYRO incorporan interruptores de clic silencioso que reducen el ruido en un <strong>90%</strong> respecto a un ratón convencional, sin sacrificar la respuesta táctil.
+        </p>
+      </details>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-neutral-100 py-8 text-center text-xs text-neutral-400">
+    © 2026 KYRO. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
